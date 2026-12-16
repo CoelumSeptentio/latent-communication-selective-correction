@@ -1,7 +1,15 @@
-cff-version: 1.2.0
+﻿cff-version: 1.2.0
 message: "Please cite this research artifact if used."
 title: "Latent communication with selective correction"
 authors:
   - family-names: Meškys
     given-names: Erlendas
-version: 0.1.0
+version: 1.0.0-rc.1
+date-released: 2026-12-16
+repository-code: "https://github.com/CoelumSeptentio/latent-communication-selective-correction"
+keywords:
+  - latent communication
+  - multi-agent systems
+  - selective correction
+  - functional reliability
+  - reproducibility
