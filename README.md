@@ -12,3 +12,11 @@ See docs/REPORT.md for scope and limitations. Archived-vector analysis is not a 
 
 ## Availability and rights
 Private review draft. Original runtime archive, model weights, and experimental implementation are not included. License and public release pending author/institution approval.
+
+## Licensing
+
+- Software: MIT License.
+- Original research data, results and documentation: CC BY 4.0.
+- Copyright (c) 2026 Erlendas Meškys.
+
+See LICENSE.md for licensing scope and third-party exclusions.
