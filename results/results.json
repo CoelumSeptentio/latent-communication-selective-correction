@@ -1,0 +1,123 @@
+{
+  "checks": 47,
+  "archive_sha256": "68b417352de3ffb62a9ae3698a549762e66ebc390d54c61edefcafbfbea79586",
+  "contexts": 48,
+  "matrix": [
+    [
+      129,
+      3
+    ],
+    [
+      58,
+      2
+    ]
+  ],
+  "delta": 0.2864583333333333,
+  "ci": [
+    0.22395833333333334,
+    0.3489583333333333
+  ],
+  "metrics": [
+    {
+      "mode": "C00",
+      "n": 192,
+      "correct": 132,
+      "accuracy": 0.6875,
+      "closed": 0,
+      "false_close": 0,
+      "payload": 64.0,
+      "wire": 1142.65625,
+      "requests": 1.0,
+      "local_rtt_ms": 1.9092609995823295,
+      "remote_rtt_ms": 188.38751956354827
+    },
+    {
+      "mode": "C01",
+      "n": 192,
+      "correct": 132,
+      "accuracy": 0.6875,
+      "closed": 56,
+      "false_close": 0,
+      "payload": 68.0,
+      "wire": 3334.8229166666665,
+      "requests": 3.0,
+      "local_rtt_ms": 5.77045449972502,
+      "remote_rtt_ms": 558.8916465640068
+    },
+    {
+      "mode": "C02",
+      "n": 192,
+      "correct": 187,
+      "accuracy": 0.9739583333333334,
+      "closed": 169,
+      "false_close": 0,
+      "payload": 76.03125,
+      "wire": 5497.526041666667,
+      "requests": 5.03125,
+      "local_rtt_ms": 9.580121001363295,
+      "remote_rtt_ms": 919.0340127097443
+    },
+    {
+      "mode": "C03",
+      "n": 192,
+      "correct": 132,
+      "accuracy": 0.6875,
+      "closed": 56,
+      "false_close": 0,
+      "payload": 116.16666666666667,
+      "wire": 4922.770833333333,
+      "requests": 4.416666666666667,
+      "local_rtt_ms": 9.055108499524067,
+      "remote_rtt_ms": 866.6366185061634
+    },
+    {
+      "mode": "C04",
+      "n": 192,
+      "correct": 192,
+      "accuracy": 1.0,
+      "closed": 192,
+      "false_close": 0,
+      "payload": 76.5,
+      "wire": 4750.151041666667,
+      "requests": 4.416666666666667,
+      "local_rtt_ms": 9.103574000164372,
+      "remote_rtt_ms": 886.7347902851179
+    },
+    {
+      "mode": "C05",
+      "n": 192,
+      "correct": 192,
+      "accuracy": 1.0,
+      "closed": 192,
+      "false_close": 0,
+      "payload": 81.45833333333333,
+      "wire": 4755.109375,
+      "requests": 4.416666666666667,
+      "local_rtt_ms": 9.249366999029007,
+      "remote_rtt_ms": 844.0690324641764
+    },
+    {
+      "mode": "C06",
+      "n": 192,
+      "correct": 192,
+      "accuracy": 1.0,
+      "closed": 192,
+      "false_close": 0,
+      "payload": 77.46875,
+      "wire": 5741.28125,
+      "requests": 5.270833333333333,
+      "local_rtt_ms": 9.659355998792307,
+      "remote_rtt_ms": 910.2130600949749
+    }
+  ],
+  "live": {
+    "codec_id": "fcd2b1f697cf25c58c0dc36c65c348fda87a83e0f2c0ea90d536417fb222cf51",
+    "correct": 132,
+    "decision_agreement": 192,
+    "n": 192,
+    "passed": true,
+    "seconds": 9.9042880050838,
+    "weight_max_abs": 7.647211552885835e-08,
+    "z_max_abs": 0.0
+  }
+}
